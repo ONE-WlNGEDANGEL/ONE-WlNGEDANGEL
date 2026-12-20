@@ -14,8 +14,6 @@ what eltnum feeling like in my name
 <img width="880" height="480" alt="overlay-image (1)" src="https://github.com/user-attachments/assets/e95bcf27-2e2f-4724-a134-c50a9337077c" />
 
 
-https://github.com/user-attachments/assets/66e5b58a-4661-4e77-9177-c9d1ab17a251
-
 
 https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
 
