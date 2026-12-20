@@ -4,8 +4,7 @@
   
 ![GitHub Views](https://komarev.com/ghpvc/?username=dualdependency&amp;color=374253&amp;style=flat&amp;label=)
 
-
-<img width="276" height="277" alt="kkd39hk7b97h1" src="https://github.com/user-attachments/assets/a60f007b-645a-4911-9189-ac98b663e110" /> <img width="276" height="277" alt="WORLD_OF_FF_Sephiroth_7★_KHUX" src="https://github.com/user-attachments/assets/cb563d2a-d3d2-4ebe-8417-cadd8a668899" />
+<img width="777" height="317" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
 
 
 what eltnum feeling like in my name
