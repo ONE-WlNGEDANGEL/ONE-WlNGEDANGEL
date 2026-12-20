@@ -4,12 +4,12 @@
   
 ![GitHub Views](https://komarev.com/ghpvc/?username=dualdependency&amp;color=374253&amp;style=flat&amp;label=)
 
-<img width="777" height="317" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
+<img width="977" height="217" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
 
 
 what eltnum feeling like in my name
 
-<img width="580" height="580" alt="overlay-image (1)" src="https://github.com/user-attachments/assets/e95bcf27-2e2f-4724-a134-c50a9337077c" />
+<img width="880" height="480" alt="overlay-image (1)" src="https://github.com/user-attachments/assets/e95bcf27-2e2f-4724-a134-c50a9337077c" />
 
 
 
