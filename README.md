@@ -20,7 +20,18 @@ https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
 
 https://github.com/user-attachments/assets/a82360e3-f8aa-45df-b83d-3007e460deda
 
-warning loud noise below
+warning loud noise + epilepsy for 2nd below
 
 https://github.com/user-attachments/assets/c9790dfa-8ec4-4a8e-9e2c-6d01738501eb
+
+
+https://github.com/user-attachments/assets/d58f3250-a7da-4150-8d76-244a58a39f7f
+
+https://github.com/user-attachments/assets/6d84603b-771b-42de-83c9-65eeaf906d29
+
+
+https://github.com/user-attachments/assets/6b9f18f7-8edf-4b73-89a2-03d68d4c4db0
+
+
+
 
