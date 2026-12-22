@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
 
 https://github.com/user-attachments/assets/a82360e3-f8aa-45df-b83d-3007e460deda
 
-warning loud noise + epilepsy for 2nd below
+warning loud noise for all videos below + epilepsy for 2nd
 
 https://github.com/user-attachments/assets/c9790dfa-8ec4-4a8e-9e2c-6d01738501eb
 
