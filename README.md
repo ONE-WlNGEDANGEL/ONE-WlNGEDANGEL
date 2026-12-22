@@ -1,4 +1,5 @@
-
+<div align="center">
+github scrolling fyp competition
 
 <div align="center">
 <img width="1200" height="675" alt="filters_quality(95)format(webp)" src="https://github.com/user-attachments/assets/f72f7ad9-1191-46b1-92ca-feb9f9b36530" />
