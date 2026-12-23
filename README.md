@@ -19,6 +19,9 @@ what eltnum feeling like in my name
 https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
 
 
+https://github.com/user-attachments/assets/95f9e65e-e351-45c0-a2ee-7ecf4c14cc97
+
+
 https://github.com/user-attachments/assets/a82360e3-f8aa-45df-b83d-3007e460deda
 
 warning loud noise for all videos below + epilepsy for 2nd
