@@ -3,7 +3,8 @@
 github readme doomscrolling videos fyp competition
 
 <div align="center">
-<img width="1200" height="675" alt="filters_quality(95)format(webp)" src="https://github.com/user-attachments/assets/f72f7ad9-1191-46b1-92ca-feb9f9b36530" />
+<img width="1920" height="1080" alt="final-fantasy-7-revelation-director-confirms-new-voice-actor_kf5w" src="https://github.com/user-attachments/assets/e4201df1-f1cf-4415-809d-106b6496b54e" />
+
 
   
 ![GitHub Views](https://komarev.com/ghpvc/?username=dualdependency&amp;color=374253&amp;style=flat&amp;label=)
