@@ -1,3 +1,4 @@
+
 <div align="center">
 github scrolling fyp competition
 
@@ -24,6 +25,10 @@ https://github.com/user-attachments/assets/95f9e65e-e351-45c0-a2ee-7ecf4c14cc97
 
 
 https://github.com/user-attachments/assets/fb0d5288-33a1-4c65-8998-36e8abf5ecaf
+
+
+
+https://github.com/user-attachments/assets/d6fb0354-94cf-4cc7-9514-a0bda188df50
 
 
 
