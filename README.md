@@ -1,6 +1,6 @@
 
 <div align="center">
-github scrolling fyp competition
+github readme doomscrolling videos fyp competition
 
 <div align="center">
 <img width="1200" height="675" alt="filters_quality(95)format(webp)" src="https://github.com/user-attachments/assets/f72f7ad9-1191-46b1-92ca-feb9f9b36530" />
@@ -14,6 +14,8 @@ github scrolling fyp competition
 what eltnum feeling like in my name
 
 <img width="880" height="480" alt="overlay-image (1)" src="https://github.com/user-attachments/assets/e95bcf27-2e2f-4724-a134-c50a9337077c" />
+
+
 
 
 
