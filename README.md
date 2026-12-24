@@ -16,7 +16,9 @@ what eltnum feeling like in my name
 
 <img width="880" height="480" alt="overlay-image (1)" src="https://github.com/user-attachments/assets/e95bcf27-2e2f-4724-a134-c50a9337077c" />
 
+true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town's best duos!
 
+<img width="291" height="67" alt="image" src="https://github.com/user-attachments/assets/5ce7ec3a-e136-4711-ab76-c13afd682a5a" />
 
 
 
