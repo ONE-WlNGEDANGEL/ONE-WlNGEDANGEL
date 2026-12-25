@@ -1,6 +1,6 @@
 
 <div align="center">
-github readme doomscrolling videos fyp competition
+github readme doomscrolling videos fyp competition *wastes your attention span on this
 
 <div align="center">
 <img width="1920" height="1080" alt="final-fantasy-7-revelation-director-confirms-new-voice-actor_kf5w" src="https://github.com/user-attachments/assets/e4201df1-f1cf-4415-809d-106b6496b54e" />
