@@ -9,7 +9,7 @@ github readme doomscrolling videos fyp competition
   
 ![GitHub Views](https://komarev.com/ghpvc/?username=dualdependency&amp;color=374253&amp;style=flat&amp;label=)
 
-<img width="250" height="160" alt="Sephiroth_Black_Wing" src="https://github.com/user-attachments/assets/324df03f-de6b-44ca-bae9-9359d9db49c1" />
+<img width="1050" height="660" alt="Sephiroth_Black_Wing" src="https://github.com/user-attachments/assets/324df03f-de6b-44ca-bae9-9359d9db49c1" />
 
 <img width="977" height="217" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
 
