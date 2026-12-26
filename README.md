@@ -13,6 +13,11 @@ github readme doomscrolling videos fyp competition *wastes your attention span o
 
 <img width="977" height="217" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
 
+me poking my friend
+
+<img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
+
+
 i like strix
 
 <img width="331" height="557" alt="overlay-image (5)" src="https://github.com/user-attachments/assets/69c04e08-9310-428e-9dca-fe5880ef483d" />
