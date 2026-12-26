@@ -17,6 +17,9 @@ me poking my friend
 
 <img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
 
+<img width="64" height="73" alt="pony-town-hi-og-boop-sit-padded-toy31-1x-no-background" src="https://github.com/user-attachments/assets/6e8a09d9-4fc2-4af2-bad1-937425f46315" />
+
+
 
 i like strix
 
