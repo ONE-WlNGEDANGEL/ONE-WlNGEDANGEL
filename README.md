@@ -17,10 +17,6 @@ me poking my friend
 
 <img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
 
-<div align="center">
-
-https://github.com/user-attachments/assets/ce7e3d91-8279-47d8-acf5-5407b262185c
-
 
 i like strix
 
