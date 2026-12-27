@@ -25,8 +25,11 @@ i like strix
 
 true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town's best duos!
 
+<div align="center">
 <img width="291" height="67" alt="image" src="https://github.com/user-attachments/assets/5ce7ec3a-e136-4711-ab76-c13afd682a5a" />
 
+<div align="center">
+<img width="616" height="437" alt="image" src="https://github.com/user-attachments/assets/8e680606-8962-4075-87e5-4321f4cec0ee" />
 
 
 https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
