@@ -31,8 +31,10 @@ true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town'
 <div align="center">
 <img width="616" height="437" alt="image" src="https://github.com/user-attachments/assets/8e680606-8962-4075-87e5-4321f4cec0ee" />
 
+us everytime we afkrot
+
 <div align="center">
-<img width="386" height="119" alt="image" src="https://github.com/user-attachments/assets/5811b869-b5da-4c6c-8068-1862acda003b" />
+<img width="406" height="400" alt="overlay-image (6)" src="https://github.com/user-attachments/assets/1f9daae3-e7ce-4773-a27b-8532f41d93c5" />
 
 
 https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
