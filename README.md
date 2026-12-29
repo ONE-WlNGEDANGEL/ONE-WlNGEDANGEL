@@ -17,6 +17,9 @@ me poking my friend
 
 <img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
 
+<div align="center">
+<img width="333" height="498" alt="pYW7QUxMgeFtDUcS0zE" src="https://github.com/user-attachments/assets/28c75a30-4f77-4203-9b81-a564ae045c90" />
+
 https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 
 
