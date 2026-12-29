@@ -25,6 +25,9 @@ https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 <details>
     <summary>my worst true-duo critteria</summary>
 true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town's best duos!
+  
+<div align="center">
+<img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
 
 <div align="center">
 <img width="291" height="67" alt="image" src="https://github.com/user-attachments/assets/5ce7ec3a-e136-4711-ab76-c13afd682a5a" />
