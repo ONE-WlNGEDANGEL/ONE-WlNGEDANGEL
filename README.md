@@ -15,7 +15,7 @@ github readme doomscrolling videos fyp competition *wastes your attention span o
 
 me poking my friend
 
-<img width="300" height="325" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
+<img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
 
 https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 
