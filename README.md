@@ -20,7 +20,7 @@ me poking my friend
 
 i like strix
 
-<img width="331" height="557" alt="overlay-image (5)" src="https://github.com/user-attachments/assets/69c04e08-9310-428e-9dca-fe5880ef483d" />
+<img width="500" height="457" alt="overlay-image (5)" src="https://github.com/user-attachments/assets/69c04e08-9310-428e-9dca-fe5880ef483d" />
 
 
 true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town's best duos!
@@ -35,6 +35,8 @@ us everytime we afkrot
 
 <div align="center">
 <img width="406" height="400" alt="overlay-image (6)" src="https://github.com/user-attachments/assets/1f9daae3-e7ce-4773-a27b-8532f41d93c5" />
+<img width="474" height="377" alt="overlay-image (7)" src="https://github.com/user-attachments/assets/38ff7e4c-851f-495d-8182-eeb76f25834b" />
+
 
 
 https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
