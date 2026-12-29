@@ -17,10 +17,10 @@ me poking my friend
 
 <img width="400" height="325" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
 
+https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 
-i like strix
 
-<img width="500" height="257" alt="overlay-image (5)" src="https://github.com/user-attachments/assets/69c04e08-9310-428e-9dca-fe5880ef483d" />
+
 
 <details>
     <summary>my worst true-duo critteria</summary>
@@ -28,12 +28,21 @@ true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town'
 
 <div align="center">
 <img width="291" height="67" alt="image" src="https://github.com/user-attachments/assets/5ce7ec3a-e136-4711-ab76-c13afd682a5a" />
-
 <div align="center">
-<img width="616" height="437" alt="image" src="https://github.com/user-attachments/assets/8e680606-8962-4075-87e5-4321f4cec0ee" />
-  
+<img width="616" height="437" alt="image" src="https://github.com/user-attachments/assets/8e680606-8962-4075-87e5-4321f4cec0ee" />  
 <div align="center">
 <img width="281" height="185" alt="image" src="https://github.com/user-attachments/assets/c2d0439b-7dfb-47f6-a242-e90f314b52aa" />
+<div align="center">
+<img width="312" height="425" alt="image" src="https://github.com/user-attachments/assets/5c15dae4-6c64-47da-a90e-f23ab6058263" />
+  <div align="center">
+<img width="575" height="389" alt="image" src="https://github.com/user-attachments/assets/47eb5414-2560-4b21-ae3e-ba187206e75f" />
+  <div align="center">
+<img width="478" height="137" alt="image" src="https://github.com/user-attachments/assets/2b4d93a0-5389-482d-953e-a826d6f377ea" />
+
+https://github.com/user-attachments/assets/834040b2-6565-40f8-92bd-d4bd58f12fed
+
+
+
 
 
 us everytime we afkrot
@@ -45,8 +54,8 @@ us everytime we afkrot
 
 <details>
     <summary>yum videos</summary>
+  
 https://github.com/user-attachments/assets/2beb6fe7-a7c4-44ba-ad9b-aabb43c76bd8
-
 
 
 https://github.com/user-attachments/assets/d6fb0354-94cf-4cc7-9514-a0bda188df50
