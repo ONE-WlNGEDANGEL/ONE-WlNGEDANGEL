@@ -11,16 +11,21 @@ github readme doomscrolling videos fyp competition *wastes your attention span o
 
 <img width="1050" height="660" alt="Sephiroth_Black_Wing" src="https://github.com/user-attachments/assets/324df03f-de6b-44ca-bae9-9359d9db49c1" />
 
-<img width="977" height="217" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
 
 me poking my friend
 
 <img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
+<img width="233" height="225" alt="pYW7QUxMgeFtDUcS0zE" src="https://github.com/user-attachments/assets/28c75a30-4f77-4203-9b81-a564ae045c90" />
 
-<div align="center">
-<img width="333" height="498" alt="pYW7QUxMgeFtDUcS0zE" src="https://github.com/user-attachments/assets/28c75a30-4f77-4203-9b81-a564ae045c90" />
+<img width="977" height="217" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
 
 https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
+
+
+https://github.com/user-attachments/assets/9981056b-37ef-4e31-8dd3-c7a521ff0f5f
+
+
+https://github.com/user-attachments/assets/3075b743-1a8b-44c9-bb27-ad91b9b62b75
 
 
 
