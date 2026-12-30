@@ -17,8 +17,8 @@ me poking my friend
 <img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
 
 <div align="center">
-  <img width="310" height="225" alt="MedalTVScreenRecording20261230143055918 (online-video-cutter com)" src="https://github.com/user-attachments/assets/5ad8a62b-3a06-48d5-83cc-0680c3232fce" />
-<img width="310" height="225" alt="40e28448-d0b7-4552-9e85-c14958035cd1" src="https://github.com/user-attachments/assets/d3ec0a2a-7a97-4a61-b7b6-dcff91894f1b" />
+  <img width="280" height="225" alt="MedalTVScreenRecording20261230143055918 (online-video-cutter com)" src="https://github.com/user-attachments/assets/5ad8a62b-3a06-48d5-83cc-0680c3232fce" />
+<img width="280" height="225" alt="40e28448-d0b7-4552-9e85-c14958035cd1" src="https://github.com/user-attachments/assets/d3ec0a2a-7a97-4a61-b7b6-dcff91894f1b" />
 <img width="233" height="225" alt="pYW7QUxMgeFtDUcS0zE" src="https://github.com/user-attachments/assets/28c75a30-4f77-4203-9b81-a564ae045c90" />
 
 <div align="center">
