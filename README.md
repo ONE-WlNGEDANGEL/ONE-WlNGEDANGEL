@@ -13,12 +13,12 @@ github readme doomscrolling videos fyp competition *wastes your attention span o
 
 
 me poking my friend
-
 <div align="center">
 <img width="400" height="225" alt="a35a66ff-b97f-454d-8b4f-3386199e6293" src="https://github.com/user-attachments/assets/1ba328c0-6cb8-4829-94d6-e01465575b8e" />
-  
-  <img width="400" height="233" alt="MedalTVScreenRecording20261230143055918 (online-video-cutter com)" src="https://github.com/user-attachments/assets/5ad8a62b-3a06-48d5-83cc-0680c3232fce" />
-<img width="400" height="263" alt="40e28448-d0b7-4552-9e85-c14958035cd1" src="https://github.com/user-attachments/assets/d3ec0a2a-7a97-4a61-b7b6-dcff91894f1b" />
+
+<div align="center">
+  <img width="360" height="225" alt="MedalTVScreenRecording20261230143055918 (online-video-cutter com)" src="https://github.com/user-attachments/assets/5ad8a62b-3a06-48d5-83cc-0680c3232fce" />
+<img width="360" height="225" alt="40e28448-d0b7-4552-9e85-c14958035cd1" src="https://github.com/user-attachments/assets/d3ec0a2a-7a97-4a61-b7b6-dcff91894f1b" />
 <img width="233" height="225" alt="pYW7QUxMgeFtDUcS0zE" src="https://github.com/user-attachments/assets/28c75a30-4f77-4203-9b81-a564ae045c90" />
 
 <img width="977" height="217" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
@@ -27,9 +27,6 @@ https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 
 
 https://github.com/user-attachments/assets/9981056b-37ef-4e31-8dd3-c7a521ff0f5f
-
-
-https://github.com/user-attachments/assets/3075b743-1a8b-44c9-bb27-ad91b9b62b75
 
 
 
@@ -113,6 +110,8 @@ https://github.com/user-attachments/assets/6d84603b-771b-42de-83c9-65eeaf906d29
 
 https://github.com/user-attachments/assets/6b9f18f7-8edf-4b73-89a2-03d68d4c4db0
 </details>
+
+<img width="498" height="281" alt="liar-dancer-kasane-teto" src="https://github.com/user-attachments/assets/147c964b-9f65-4270-b349-6543731b77f6" />
 
 
 
