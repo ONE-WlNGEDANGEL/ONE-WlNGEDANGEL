@@ -22,11 +22,11 @@ me poking my friend
 <img width="233" height="225" alt="pYW7QUxMgeFtDUcS0zE" src="https://github.com/user-attachments/assets/28c75a30-4f77-4203-9b81-a564ae045c90" />
 
 <div align="center">
-<img width="280" height="190" alt="6283f4d1-c68d-4a30-ae98-0a96352f4d32" src="https://github.com/user-attachments/assets/3dab5a7c-2db2-4b32-95a0-3e3e1ce7f949" />
-<img width="280" height="190" alt="aa75f455-b4df-4b5f-9f96-18ce5bdaad67" src="https://github.com/user-attachments/assets/ff6f2ecf-ca09-442a-af05-fae7d102ce72" />
-<img width="280" height="190" alt="9f792e45-644d-4799-bfa2-37a649832ead" src="https://github.com/user-attachments/assets/cd8d7432-e6d3-4d77-8246-b0414c4a161a" />
-  <img width="280" height="190" alt="ba4bca7f-5913-495e-a643-64165b6f8782" src="https://github.com/user-attachments/assets/717c83f6-e8e9-45ef-9e09-5f175702ca91" />
-<img width="280" height="190" alt="b9395fb2-9129-435b-ade7-632be588fdfe" src="https://github.com/user-attachments/assets/5b8b5500-9ca5-46b7-9c22-4e4cdc226fa1" />
+<img width="260" height="190" alt="6283f4d1-c68d-4a30-ae98-0a96352f4d32" src="https://github.com/user-attachments/assets/3dab5a7c-2db2-4b32-95a0-3e3e1ce7f949" />
+<img width="260" height="190" alt="aa75f455-b4df-4b5f-9f96-18ce5bdaad67" src="https://github.com/user-attachments/assets/ff6f2ecf-ca09-442a-af05-fae7d102ce72" />
+<img width="260" height="190" alt="9f792e45-644d-4799-bfa2-37a649832ead" src="https://github.com/user-attachments/assets/cd8d7432-e6d3-4d77-8246-b0414c4a161a" />
+  <img width="260" height="190" alt="ba4bca7f-5913-495e-a643-64165b6f8782" src="https://github.com/user-attachments/assets/717c83f6-e8e9-45ef-9e09-5f175702ca91" />
+<img width="240" height="190" alt="b9395fb2-9129-435b-ade7-632be588fdfe" src="https://github.com/user-attachments/assets/5b8b5500-9ca5-46b7-9c22-4e4cdc226fa1" />
 <img width="200" height="190" alt="8258d17d-5c72-4df3-9b85-0429567b8cb6" src="https://github.com/user-attachments/assets/e9332464-6ed7-4e79-a957-52d31b6a1615" />
 
 
