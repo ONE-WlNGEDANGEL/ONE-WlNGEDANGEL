@@ -37,7 +37,6 @@ https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 
 https://github.com/user-attachments/assets/9981056b-37ef-4e31-8dd3-c7a521ff0f5f
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=ammardanish888&cover_image=true&theme=default&show_offline=false&background_color=cfcec4&interchange=true&profanity=false&hide_remaster=false&bar_color=3e4041)](https://github.com/kittinan/spotify-github-profile)
 
 
 <details>
