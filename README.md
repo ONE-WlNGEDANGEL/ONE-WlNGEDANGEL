@@ -29,11 +29,9 @@ me poking my friend
 <img width="240" height="190" alt="b9395fb2-9129-435b-ade7-632be588fdfe" src="https://github.com/user-attachments/assets/5b8b5500-9ca5-46b7-9c22-4e4cdc226fa1" />
 <img width="200" height="190" alt="8258d17d-5c72-4df3-9b85-0429567b8cb6" src="https://github.com/user-attachments/assets/e9332464-6ed7-4e79-a957-52d31b6a1615" />
 
-  <div align="center">
-<img width="498" height="374" alt="sephiroth-mcdonald&#39;s" src="https://github.com/user-attachments/assets/fdef24dc-1a78-4f75-90ba-59b758551290" />
 
 
-<img width="977" height="217" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
+<img width="977" height="50" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
 
 https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 
