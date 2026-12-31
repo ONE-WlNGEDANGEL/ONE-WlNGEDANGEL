@@ -30,8 +30,7 @@ me poking my friend
 <img width="200" height="190" alt="8258d17d-5c72-4df3-9b85-0429567b8cb6" src="https://github.com/user-attachments/assets/e9332464-6ed7-4e79-a957-52d31b6a1615" />
 
 
-
-<img width="977" height="50" alt="WoFF_Sephiroth_Meteor" src="https://github.com/user-attachments/assets/55285f66-0c8e-49b4-903f-248af57ae9d4" />
+<img width="800" height="100" alt="6cfb21d5-ec93-4fcd-bfb3-89410e96c877" src="https://github.com/user-attachments/assets/1b01c919-8656-4f04-98cb-2348dcd7c21e" />
 
 https://github.com/user-attachments/assets/9a844c9a-a3c6-4605-9c03-e7f98f638ebc
 
