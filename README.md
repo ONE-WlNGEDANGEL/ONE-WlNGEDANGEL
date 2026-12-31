@@ -77,6 +77,15 @@ true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town'
 <img width="398" height="612" alt="image" src="https://github.com/user-attachments/assets/aaaf18b5-de66-4c38-9210-33f5223e70c6" />
            <div align="center">
 <img width="442" height="516" alt="image" src="https://github.com/user-attachments/assets/2917fb4e-a753-453d-b287-f3717770a82e" />
+<div align="center">
+<img width="356" height="118" alt="image" src="https://github.com/user-attachments/assets/3ca9a45e-9a3f-4c9d-a97a-14a8ec382141" />
+<img width="383" height="272" alt="image" src="https://github.com/user-attachments/assets/ed31dfe1-74fe-4b50-af9a-e01c1749d42f" />
+
+<div align="center">
+  our sonas am the red one
+
+  <div align="center">
+<img width="462" height="389" alt="image" src="https://github.com/user-attachments/assets/603657aa-f50f-4f57-aa6d-8b4471f482b3" />
 
 
 https://github.com/user-attachments/assets/834040b2-6565-40f8-92bd-d4bd58f12fed
