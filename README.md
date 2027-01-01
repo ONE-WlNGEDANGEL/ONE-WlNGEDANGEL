@@ -49,6 +49,13 @@ true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town'
   all clips and ss are me and <a href="https://github.com/sharpestvictory">@sharpestvictory</a> <- This Dude
   
 <div align="center">
+who wants sephi to be in their dms
+  
+<div align="center">
+<img width="72" height="65" alt="image" src="https://github.com/user-attachments/assets/0d01ac22-a72b-45e9-821e-7d2077875473" />
+
+  
+<div align="center">
 <img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
 
 <div align="center">
@@ -80,12 +87,9 @@ true duo am i right @NocturnalWhisper and @sharpestvictory are one of Pony Town'
 <div align="center">
 <img width="356" height="118" alt="image" src="https://github.com/user-attachments/assets/3ca9a45e-9a3f-4c9d-a97a-14a8ec382141" />
 <img width="383" height="272" alt="image" src="https://github.com/user-attachments/assets/ed31dfe1-74fe-4b50-af9a-e01c1749d42f" />
+    <div align="center">
+<img width="372" height="103" alt="image" src="https://github.com/user-attachments/assets/53dec6a5-38c4-419d-8e8e-42df05841c9d" />
 
-<div align="center">
-  our sonas am the red one
-
-  <div align="center">
-<img width="462" height="389" alt="image" src="https://github.com/user-attachments/assets/603657aa-f50f-4f57-aa6d-8b4471f482b3" />
 
 
 https://github.com/user-attachments/assets/834040b2-6565-40f8-92bd-d4bd58f12fed
